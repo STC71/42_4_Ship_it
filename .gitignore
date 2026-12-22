@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+artifacts/
+ex04/dist/
+ex04/build/
+**/*.egg-info/

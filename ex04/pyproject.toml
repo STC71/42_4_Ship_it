@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dl_predictor"
+version = "0.0.1"
+description = "A trained deep learning model, ready to predict"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [
+  {name = "42 Málaga"},
+]
+dependencies = ["torch"]
+
+[tool.setuptools]
+package-dir = {"" = "dl_predictor"}
+packages = ["dl_predictor"]
+
+[tool.setuptools.package-data]
+dl_predictor = ["model.pt"]
